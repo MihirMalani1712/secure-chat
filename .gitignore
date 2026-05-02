@@ -1,0 +1,53 @@
+# TLS — regenerate with ./generate_certs.sh
+server/certs/
+*.pem
+*.key
+
+# Runtime data (users, received files)
+server/data/
+
+# Local vendored packages — use: pip install -r requirements.txt
+deps/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Screenshots (reports / demos)
+Screenshots/
+screenshots/
+
+# Local coursework artifacts (keep out of GitHub)
+NP_Project_Code_Group4.pdf
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs / env files
+*.log
+.env
+.env.*
